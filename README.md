@@ -24,6 +24,7 @@ A selection of folders in Terrebonne-open-sources, for readers coming to the sub
 [off-street parking as built, 1954–55](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/1954-underwriters-plans-terrebonne-garages/README.md) ·
 [how wide the street is (LiDAR 2015)](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2015-lidar-terrebonne-street-width/README.md) ·
 [who rides in winter: counts and frequency](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-winter-counts-user-frequency/README.md) ·
+[young cyclists killed on the island of Montréal: a press record from digitized newspapers](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/1898-2008-montreal-island-young-cyclist-deaths-press/README.md) ·
 [weather, daylight, snow and bicycle traffic (draft)](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-weather-and-bike-traffic/README.md) ·
 [parking supply and demand](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-parking-supply-demand-survey-context/README.md) ·
 [automobiles and curb along the corridor (preliminary)](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-terrebonne-corridor-vehicles-and-curb/README.md) ·
