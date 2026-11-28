@@ -18,6 +18,7 @@ This page is the map. Each link below opens the repository's README, which says 
 A selection of folders in Terrebonne-open-sources, for readers coming to the subject:
 [the 2023 EXP study](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2023-exp-mobility-study/README.md) ·
 [the 2024 approvals](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2024-project-approval/README.md) ·
+[bike lanes on the arterial network and the boroughs' powers: a map of the texts](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-arterial-network-delegation-texts/README.md) ·
 [borough council, October 6, 2026](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-10-06-borough-council/README.md) ·
 [CBC Daybreak, October 9, 2026](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-cbc-daybreak-interview/README.md) ·
 [the City's bicycle counters](https://github.com/OpenMobilityData/Terrebonne-open-sources/blob/main/2026-city-bike-counters/README.md) ·
